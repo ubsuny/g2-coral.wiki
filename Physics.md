@@ -1,3 +1,6 @@
 <!--
-This is for explaining the physics of single photon sources and the g2 function.
+This is for explaining the physics of my project:
+- a single photon sources
+- HBT experiments
+- the g2 function
 --!>
