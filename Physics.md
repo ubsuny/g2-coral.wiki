@@ -30,3 +30,7 @@ Fig.1 describes how the incident beam gets splitted and measured by a pair of co
 <img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\g^{(2)}(\tau)=\frac{<I(t)*I(t+\tau)>}{{<I(t)>}^2}">  
 
 where the intensity ![](https://latex.codecogs.com/gif.latex?\\-I) is proportionate to the number of photons detected. Hence a normalized  ![](https://latex.codecogs.com/gif.latex?\\-g^{(2)}(\tau)) function indicates the probability of a two-photon correlation. In Fig.2 we can see the ![](https://latex.codecogs.com/gif.latex?\\-g^{(2)}) is saturating to one at long time delay for both two sources, which means for the same light source, the time-averaged intensity (for a long time period) remains the same. However, at zero time delay, those two sources have different behaviours: ![](https://latex.codecogs.com/gif.latex?\\-g^{(2)}(0)) goes to zero for a single photon source which represents a zero probability for detecting more than one photon at the same time, that is to say, one pulse can only contain one photon. By contrast, a coherent laser typically has a constant ![](https://latex.codecogs.com/gif.latex?\\-g^{(2)}(\tau)) equaling to one at all time difference ![](https://latex.codecogs.com/gif.latex?\\-\tau) due to its coherece nature.
+
+<p align="center">
+<img width="500" alt="portfolio_view" src="https://github.com/ubsuny/g2-coral/blob/figures/figures/g2simple.png">  
+<p align="center">Figure 2. A simple g(2) plot for a coherent laser (blue) and a single photon source (red).
