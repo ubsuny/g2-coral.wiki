@@ -3,7 +3,7 @@
 ***
 
 In this wiki you can find such contents within pages:
-- physics
+- Physics
 - CNN
 - Coral
 - Physics
