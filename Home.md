@@ -3,10 +3,9 @@
 ***
 
 In this wiki you can find such contents within pages:
-- Physics
-- CNN
-- Coral
-- Physics
-- Statistical Model
-- Traditional Method
+- Physics: single photon sources, HBT experiments, g2 function
+- CNN: defenitions of CNN, implementation in this project
+- Coral: Edge TPU
+- Statistical Model: Bayesian model, implementation in this project
+- Traditional Method: Levenberg-Marquardt algorithm
 - Unsolved Problems & Next Goal
