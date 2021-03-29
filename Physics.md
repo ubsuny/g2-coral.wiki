@@ -14,8 +14,9 @@ _Background knowledge and physics behind this project_
 Distinct from a thermal light source or a coherent laser, a single photon source can emit light with single particles or photons which could be detected. In general, a single photon source is considered as a quantum light source with anti-bunching behaviours, which means there always exists a time interval between two consecutive photons. Therefore, such a special light light is governed by a sub-Poisson distribution, which means the distribution variance is smaller than the mean. 
 
 ## Why do we care about a single photon source?
-Due to its anti-bunching behaviours, single photon sources have been implemented in a variety of quantum systems.For example, with better statistics than a normal laser which comes with a shot noise, it provides lower noise for better optical measurements in Quantum Metrology. And a true single photon source compared to a attenuated laser, has higher security in Quantum Key Distribution. Moreover, it also shows potential in Quantum Computing and to generate photon pair source.
+Due to its anti-bunching behaviours, single photon sources have been implemented in a variety of quantum systems. For example, with better statistics than a normal laser which comes with a shot noise, it provides lower noise for better optical measurements in Quantum Metrology. And a true single photon source compared to a attenuated laser, contains only one photon in a pulse which can effectively secure the information transfer process in Quantum Key Distribution. Moreover, it also shows promising potential for generating photon pair source in Quantum Computing.
 
 
 ## How can we measure a single photon source?
-
+Based on its anti-bunching nature, the Hanbury Brown and Twiss (HBT) experiment is introduced to learn the intensity correlation.# Generally the cor HBT effect 
+resulted from the particle-wave duality
