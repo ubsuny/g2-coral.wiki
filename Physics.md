@@ -27,4 +27,4 @@ Based on its anti-bunching nature, the Hanbury Brown and Twiss (HBT) experiment 
 Fig.1 describes how the incident beam gets splitted and measured by a pair of correlated detectors. Those detectors have a high count rate in MHz so that they're are able to record a huge number of photon events in a short time period. By varying the time difference ![](https://latex.codecogs.com/gif.latex?\\-\tau) between those events one can get a second-order correlation function (i.e. a ![](https://latex.codecogs.com/gif.latex?\\-g^{(2)}(\tau)) function):
 
 <p align="center">
-<img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\-g^{(2)}(\tau)=\frac{<I(t)*I(t+\tau)>}{{<I(t)>}^2}">  
+<img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\g^{(2)}(\tau)=\frac{<I(t)*I(t+\tau)>}{{<I(t)>}^2}">  
