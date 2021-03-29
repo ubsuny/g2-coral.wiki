@@ -33,4 +33,4 @@ where the intensity ![](https://latex.codecogs.com/gif.latex?\\-I) is proportion
 
 <p align="center">
 <img width="500" alt="portfolio_view" src="https://github.com/ubsuny/g2-coral/blob/figures/figures/g2simple.png">  
-<p align="center">Figure 2. A simple g(2) plot for a coherent laser (blue) and a single photon source (red).
+<p align="center">Figure 2. A simple g(2) plot for a coherent laser (blue) and a single photon source (red). The time difference is normalized by coherence length ![](https://latex.codecogs.com/gif.latex?\\-\tau_c).
