@@ -5,7 +5,7 @@ This is for explaining the physics of my project:
 - the g2 function
 --!>
 
-##  Background knowledge and physics behind this project
+##2 Background knowledge and physics behind this project
 
 - fs
 - ew
