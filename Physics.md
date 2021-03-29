@@ -18,5 +18,5 @@ Due to its anti-bunching behaviours, single photon sources have been implemented
 
 
 ## How can we measure a single photon source?
-Based on its anti-bunching nature, the Hanbury Brown and Twiss (HBT) experiment is introduced to learn the intensity correlation.# Generally the cor HBT effect 
-resulted from the particle-wave duality
+Based on its anti-bunching nature, the Hanbury Brown and Twiss (HBT) experiment is introduced to learn intensity correlation from the source. The particle-wave duality of an incoming beam results in such correlation effects in intensity which can be detected by correlating several detectors. The experiment setup is shown below:
+
