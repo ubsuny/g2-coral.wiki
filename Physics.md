@@ -24,6 +24,7 @@ Based on its anti-bunching nature, the Hanbury Brown and Twiss (HBT) experiment 
 <img width="500" alt="portfolio_view" src="https://github.com/ubsuny/g2-coral/blob/figures/figures/HBT.png">  
 <p align="center">Figure 1. HBT experiment setup. The crimson circle represents incident photons passing through a 50:50 beam splitter, abbreviated as BS, which equally splits the incoming beam into two paths. Each path will travel into a photon detector (D1 and D2) and both detectors are time-correlated.
 
-Fig.1 describes how the incident beam gets splitted and measured by a pair of correlated detectors. Those detectors have a high count rate in MHz so that they're are able to record a huge number of photon events in a short time period. By varying the time difference between those events one can get a second-order correlation function i.e. a  function
+Fig.1 describes how the incident beam gets splitted and measured by a pair of correlated detectors. Those detectors have a high count rate in MHz so that they're are able to record a huge number of photon events in a short time period. By varying the time difference ![](https://latex.codecogs.com/gif.latex?\\-\tau) between those events one can get a second-order correlation function (i.e. a ![](https://latex.codecogs.com/gif.latex?\\-g^{(2)}(\tau)) function):
 
-![](https://latex.codecogs.com/gif.latex?\\g^{(2)})
+<p align="center">
+<img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\-g^{(2)}(\tau)=\frac{<I(t)*I(t+\tau)>}{{<I(t)>}^2}">  
