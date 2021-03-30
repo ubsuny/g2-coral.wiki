@@ -10,5 +10,5 @@ A Tensor Processing Unit (TPU) is an AI accelerator application-specific integra
 
 
 <p align="center">
-<img width="500" alt="portfolio_view" src="https://github.com/ubsuny/g2-coral/blob/figures/figures/coral.png">  
+<img width="500" alt="portfolio_view" src="https://github.com/ubsuny/g2-coral/blob/figures/figures/Coraldev.jpg">  
 <p align="center">Figure 1. A Google Coral Dev Board.
