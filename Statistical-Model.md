@@ -38,3 +38,10 @@ and for ![](https://latex.codecogs.com/gif.latex?\\-p(y_i(\theta))) which follow
 <img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\P(y_i(\theta))=\prod_j\frac{e^{-\frac{|\theta_j|}{\sigma_j}}}{2\sigma_j}">  (4)
 
 where ![](https://latex.codecogs.com/gif.latex?\\-\theta_j) is a subset of {![](https://latex.codecogs.com/gif.latex?\\-\theta)}
+
+Once plugging eq (3) and (4) into eq (2) we will find the optimazation objective is:
+
+<p align="center">
+<img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\\sum_i(n_ilog[y_i(\theta)]-y_i(\theta))-\sum_j\lambda_j|\theta_j|">  (5)
+
+where ![](https://latex.codecogs.com/gif.latex?\\-\lambda_j) is a hyperparameter depending on the standard deviation of each parameter ![](https://latex.codecogs.com/gif.latex?\\-\theta_j):![](https://latex.codecogs.com/gif.latex?\\-\sigma_j=\lambda_j^{-1}). Then for a given incident light source, {![](https://latex.codecogs.com/gif.latex?\\-\theta)} needs to be derived and used as parameters to maximaze the posterior distribution eq (5) then the signal data ![](https://latex.codecogs.com/gif.latex?\\-y_i(\theta)) can be acquired.
