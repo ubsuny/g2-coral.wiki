@@ -17,4 +17,6 @@ Bayes' theorem, named after an English statistician Thomas Bayes, is to describe
 P(A|B) here represents the probability of event A giving event B as an evidence. While P(B|A) is a likelihood function describing the probability of evidence B if event A is true. P(A) is the prior knowledge that is one's belief about A without taking the evidence into account and P(B) is called a marginal likelihood and can be considered as a normalization factor.
 
 ## What is the MAP?
-Maximum a posteriori (MAP) estimation _(from Latin so it's not a typo)_ is the mode of the posterior distribution. It can be utilized to estimate data points which are not directly measurable or difficult to acquire in an experiment.
+Maximum a posteriori (MAP) estimation _(from Latin so it's not a typo)_ is the mode of the posterior distribution. It can be utilized to estimate data points which are not directly measurable or difficult to acquire in an experiment. 
+
+In our case, for example, due to low intensity of an incident source, it usually takes a long time to acquire enough photons and has a rather low signal to noise ratio.
