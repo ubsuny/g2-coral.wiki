@@ -2,7 +2,7 @@
 
 ***
 
-In this wiki you can find such contents within pages:
+In this wiki you can find following topics within pages:
 - Physics: single photon sources, HBT experiments, g2 function
 - CNN: defenitions of CNN, implementation in this project
 - Coral: Edge TPU
