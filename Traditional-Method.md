@@ -12,4 +12,4 @@ A popular method for analyzing g2 data is Levenberg-Marquardt Fitting.[1]
 
 ***
 ## References
-[1] 
+[1] D. Marquardt, Journal of the Society for Industrial and Applied Mathematics, 1963, Vol. 11, No. 2 : pp. 431-441, https://doi.org/10.1137/0111030
