@@ -45,3 +45,8 @@ Once plugging eq (3) and (4) into eq (2) we will find the optimazation objective
 <img width="250" alt="portfolio_view" src="https://latex.codecogs.com/gif.latex?\\\sum_i(n_ilog[y_i(\theta)]-y_i(\theta))-\sum_j\lambda_j|\theta_j|">  (5)
 
 where ![](https://latex.codecogs.com/gif.latex?\\-\lambda_j) is a hyperparameter depending on the standard deviation of each parameter ![](https://latex.codecogs.com/gif.latex?\\-\theta_j):![](https://latex.codecogs.com/gif.latex?\\-\sigma_j=\lambda_j^{-1}). Then for a given incident light source, {![](https://latex.codecogs.com/gif.latex?\\-\theta)} needs to be derived and used as parameters to maximaze the posterior distribution eq (5) then the signal data ![](https://latex.codecogs.com/gif.latex?\\-y_i(\theta)) can be acquired.
+
+
+***
+## References
+[1] S. M. Kay, Fundamentals of statistical signal processing (Prentice Hall PTR, 1993), http://users.isr.ist.utl.pt/~pjcro/temp/Fundamentals%20Of%20Statistical%20Signal%20Processing--Estimation%20Theory-Kay.pdf
