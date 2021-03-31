@@ -7,4 +7,4 @@ This is to explain the traditional data analysis method for g2 data: Levenberg-M
 
 _We want to study the speedup of this algorithm compared to some traditional data analysis methods._
 
-A popular method for g2 correlation is Levenberg-Marquardt Fitting.
+A popular method for analyzing g2 data is Levenberg-Marquardt Fitting.
