@@ -15,6 +15,6 @@ A Tensor Processing Unit (TPU) is an AI accelerator application-specific integra
 
 
 ***
-References
-[1] Google, https://coral.ai/
+## References
+[1] Google, https://coral.ai/  
 [2] Edge TPU faq, Google, https://coral.ai/docs/edgetpu/faq/
