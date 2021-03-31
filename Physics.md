@@ -11,10 +11,10 @@ _Background knowledge and physics behind this project_
 
 
 ## What is a single photon source?
-Distinct from a thermal light source or a coherent laser, a single photon source can emit light with single particles or photons which could be detected. In general, a single photon source is considered as a quantum light source with anti-bunching behaviours, which means there always exists a time interval between two consecutive photons. Therefore, such a special light light is governed by a sub-Poisson distribution, which means the distribution variance is smaller than the mean. 
+Distinct from a thermal light source or a coherent laser, a single photon source can emit light with single particles or photons which could be detected.[1] In general, a single photon source is considered as a quantum light source with anti-bunching behaviours, which means there always exists a time interval between two consecutive photons. Therefore, such a special light light is governed by a sub-Poisson distribution, which means the distribution variance is smaller than the mean. 
 
 ## Why do we care about a single photon source?
-Due to its anti-bunching behaviours, single photon sources have been implemented in a variety of quantum systems. For example, with better statistics than a normal laser which comes with a shot noise, it provides lower noise for better optical measurements in Quantum Metrology. And a true single photon source compared to a attenuated laser, contains only one photon in a pulse which can effectively secure the information transfer process in Quantum Key Distribution. Moreover, it also shows promising potential for generating photon pair source in Quantum Computing.
+Due to its anti-bunching behaviours, single photon sources have been implemented in a variety of quantum systems.[2-5] For example, with better statistics than a normal laser which comes with a shot noise, it provides lower noise for better optical measurements in Quantum Metrology.[3] And a true single photon source compared to a attenuated laser, contains only one photon in a pulse which can effectively secure the information transfer process in Quantum Key Distribution.[4] Moreover, it also shows promising potential for generating photon pair source in Quantum Computing.[5]
 
 
 ## How can we measure a single photon source?
@@ -34,3 +34,15 @@ where the intensity ![](https://latex.codecogs.com/gif.latex?\\-I) is proportion
 <p align="center">
 <img width="500" alt="portfolio_view" src="https://github.com/ubsuny/g2-coral/blob/figures/figures/g2simple.png">  
 <p align="center">Figure 2. A simple g(2) plot for a coherent laser (blue) and a single photon source (red). The time difference is normalized by its coherence length τ_c.
+
+***
+## References
+[1] Weisbuch, C. & Winter, B. Quantum Semiconductor Structures(Academic, 1991)  
+  
+[2] Michler, P. et al. A quantum dot single-photon turnstile device. Science 290,2282-2285 (2000), https://science.sciencemag.org/content/290/5500/2282  
+  
+[3] Giovannetti, V., Lloyd, S. & Maccone, L. Advances in quantum metrology. Nature Photon 5, 222–229 (2011). https://doi.org/10.1038/nphoton.2011.35  
+  
+[4] Azuma, K., Tamaki, K. & Munro, W. All-photonic intercity quantum key distribution. Nat Commun 6, 10171 (2015). https://doi.org/10.1038/ncomms10171
+  
+[5] Langford, N., Ramelow, S., Prevedel, R. et al. Efficient quantum computing using coherent photon conversion. Nature 478, 360–363 (2011). https://doi.org/10.1038/nature10463
