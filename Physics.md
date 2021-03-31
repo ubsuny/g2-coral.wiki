@@ -39,12 +39,12 @@ where the intensity ![](https://latex.codecogs.com/gif.latex?\\-I) is proportion
 ## References
 [1] Weisbuch, C. & Winter, B. Quantum Semiconductor Structures(Academic, 1991)  
   
-[2] Michler, P. et al. A quantum dot single-photon turnstile device. Science 290,2282-2285 (2000), https://science.sciencemag.org/content/290/5500/2282  
+[2] Michler, P. et al. A quantum dot single-photon turnstile device, Science 290,2282-2285 (2000), https://science.sciencemag.org/content/290/5500/2282  
   
-[3] Giovannetti, V., Lloyd, S. & Maccone, L. Advances in quantum metrology. Nature Photon 5, 222–229 (2011). https://doi.org/10.1038/nphoton.2011.35  
+[3] Giovannetti, V., Lloyd, S. & Maccone, L. Advances in quantum metrology, Nature Photon 5, 222–229 (2011), https://doi.org/10.1038/nphoton.2011.35  
   
-[4] Azuma, K., Tamaki, K. & Munro, W. All-photonic intercity quantum key distribution. Nat Commun 6, 10171 (2015). https://doi.org/10.1038/ncomms10171
+[4] Azuma, K., Tamaki, K. & Munro, W. All-photonic intercity quantum key distribution, Nat Commun 6, 10171 (2015), https://doi.org/10.1038/ncomms10171
   
-[5] Langford, N., Ramelow, S., Prevedel, R. et al. Efficient quantum computing using coherent photon conversion. Nature 478, 360–363 (2011). https://doi.org/10.1038/nature10463  
+[5] Langford, N., Ramelow, S., Prevedel, R. et al. Efficient quantum computing using coherent photon conversion, Nature 478, 360–363 (2011) https://doi.org/10.1038/nature10463  
   
 [6] R. H. Brown and R. Twiss, Proc. Roy. Soc. London A 243, 291 (1958)
